@@ -1,0 +1,51 @@
+:root {
+  --aciel-green: #1f5a3d; 
+  --aciel-green-dark: #163f2b;
+  --aciel-offwhite: #f6f4ee;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--aciel-offwhite);
+}
+
+.navbar.bg-dark,
+footer.bg-dark {
+  background-color: var(--aciel-green-dark) !important;
+}
+
+.hero {
+  background-color: #e3ece5;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--aciel-green);
+  --bs-btn-border-color: var(--aciel-green);
+  --bs-btn-hover-bg: var(--aciel-green-dark);
+  --bs-btn-hover-border-color: var(--aciel-green-dark);
+  --bs-btn-active-bg: var(--aciel-green-dark);
+  --bs-btn-active-border-color: var(--aciel-green-dark);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--aciel-green);
+  --bs-btn-border-color: var(--aciel-green);
+  --bs-btn-hover-bg: var(--aciel-green);
+  --bs-btn-hover-border-color: var(--aciel-green);
+  --bs-btn-active-bg: var(--aciel-green-dark);
+  --bs-btn-active-border-color: var(--aciel-green-dark);
+}
+
+.progress-bar {
+  background-color: var(--aciel-green);
+}
+
+.card {
+  border: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(31, 90, 61, 0.25);
+}
